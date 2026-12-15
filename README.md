@@ -21,5 +21,4 @@ AdventureWorksDW2025 — `dbo.vTargetMail`.
 - `informe/`: resumen ejecutivo.
 - `fichas/`: fichas individuales.
 
-## Estado
-En desarrollo.
+
